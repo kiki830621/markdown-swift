@@ -17,7 +17,7 @@ Add to your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/kiki830621/markdown-swift.git", from: "0.1.0")
+    .package(url: "https://github.com/PsychQuant/markdown-swift.git", from: "0.1.0")
 ]
 ```
 
@@ -153,5 +153,5 @@ MIT License
 
 ## Related Projects
 
-- [macdoc](https://github.com/kiki830621/macdoc) - Word to Markdown converter using this library
-- [ooxml-swift](https://github.com/kiki830621/ooxml-swift) - OOXML parser for Swift
+- [macdoc](https://github.com/PsychQuant/macdoc) - Word to Markdown converter using this library
+- [ooxml-swift](https://github.com/PsychQuant/ooxml-swift) - OOXML parser for Swift
